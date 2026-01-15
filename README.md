@@ -1,7 +1,7 @@
 Hi 👋 I'm Efe
 
 🎓 Computer Engineer 
-💻 Junior Backend Developer & Automation Enthusiast  
+💻 Junior Backend Developer
 🌍 Open to remote opportunities
 
 ### What I Know
