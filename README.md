@@ -1,8 +1,8 @@
-Hi 👋 I'm Efe
+Hi I'm Efe
 
-🎓 Computer Engineer 
-💻 Junior Backend Developer
-🌍 Open to remote opportunities
+ Computer Engineer 
+ Junior Backend Developer
+ Open to remote opportunities
 
 ### What I Know
 - **Frontend:** HTML, CSS, JavaScript, React
@@ -15,5 +15,5 @@ Hi 👋 I'm Efe
 - Automation
 - Backend Systems
 
-📫 Contact  
+Contact  
 - LinkedIn: www.linkedin.com/in/efe-varan
