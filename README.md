@@ -1,8 +1,7 @@
 Hi I'm Efe
 
- Computer Engineer 
- Junior Backend Developer
- Open to remote opportunities
+ Junior Computer Engineer 
+ Open to opportunities
 
 ### What I Know
 - **Frontend:** HTML, CSS, JavaScript, React
